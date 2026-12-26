@@ -23,3 +23,4 @@ g10-geography-e2
 g10-geography-e1
 g10-chinese-e1
 g10-chinese-e2
+g10-earth-e1
