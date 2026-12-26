@@ -6,3 +6,4 @@ g10-physics-e2
 g10-math-e3
 g10-biology-e3
 g10-physics-e3
+g10-civics-e3
