@@ -1453,7 +1453,7 @@
  "passages": {
   "p1": {
    "title": "四種生物體分子",
-   "html": "<p>品妤分析四種生物體分子甲～丁，結果如下表。</p><table><tr><th>分子</th><th>所含元素</th><th>觀察結果</th></tr><tr><td>甲</td><td>C、H、O</td><td>遇碘液呈藍黑色</td></tr><tr><td>乙</td><td>C、H、O、N、S</td><td>加熱後凝固，冷卻也不恢復</td></tr><tr><td>丙</td><td>C、H、O</td><td>不溶於水，可溶於正己烷</td></tr><tr><td>丁</td><td>C、H、O、N、P</td><td>細胞核中含量多，攜帶遺傳訊息</td></tr></table>"
+   "html": "<p>品妤分析四種生物體分子甲～丁，結果如下表。</p><table><tr><th style='white-space:nowrap'>分子</th><th>所含元素</th><th>觀察結果</th></tr><tr><td>甲</td><td>C、H、O</td><td>遇碘液呈藍黑色</td></tr><tr><td>乙</td><td>C、H、O、N、S</td><td>加熱後凝固，冷卻也不恢復</td></tr><tr><td>丙</td><td>C、H、O</td><td>不溶於水，可溶於正己烷</td></tr><tr><td>丁</td><td>C、H、O、N、P</td><td>細胞核中含量多，攜帶遺傳訊息</td></tr></table>"
   }
  },
  "questions": [
@@ -1812,7 +1812,7 @@
  "passages": {
   "p1": {
    "title": "肥皂去油實驗",
-   "html": "<p>小安在三支試管中各加入 5 mL 沙拉油。甲加入 10 mL 蒸餾水；乙加入 10 mL 蒸餾水和少量肥皂；丙加入等量肥皂，但改用 10 mL 含較多鈣離子、鎂離子的井水。用力搖晃後靜置，結果如下表。</p><table><tr><th>試管</th><th>結果</th></tr><tr><td>甲</td><td>很快分成上、下兩層</td></tr><tr><td>乙</td><td>成為乳白色混濁液體，久置也不易分層</td></tr><tr><td>丙</td><td>出現白色浮渣，仍有明顯的油層</td></tr></table>"
+   "html": "<p>小安在三支試管中各加入 5 mL 沙拉油。甲加入 10 mL 蒸餾水；乙加入 10 mL 蒸餾水和少量肥皂；丙加入等量肥皂，但改用 10 mL 含較多鈣離子、鎂離子的井水。用力搖晃後靜置，結果如下表。</p><table><tr><th style='white-space:nowrap'>試管</th><th>結果</th></tr><tr><td>甲</td><td>很快分成上、下兩層</td></tr><tr><td>乙</td><td>成為乳白色混濁液體，久置也不易分層</td></tr><tr><td>丙</td><td>出現白色浮渣，仍有明顯的油層</td></tr></table>"
   }
  },
  "questions": [
