@@ -53,23 +53,23 @@
     "水圳讓旱田變水田：<b>八堡圳</b>（施世榜，引濁水溪水灌溉彰化）、<b>瑠公圳</b>（郭錫瑠父子，在臺北）。"
    ],
    "mnemonic": "大租在上、小租在中、佃人下田；劉銘傳砍四留六，日本 1905 一次收光。",
-   "trap": "減四留六是<b>大租戶</b>少收四成，不是小租戶；大租權到<b>日治 1905 年</b>才被收買廢除，劉銘傳沒有廢掉它。",
+   "trap": "減四留六是<b>大租戶</b>少收四成，不是小租戶；大租權到<b>日治 1904 到 1905 年</b>才被收買廢除，劉銘傳沒有廢掉它。",
    "joke": "一田二主就像房子有大房東和二房東：大房東收大租、二房東收小租，真正住進去（下田耕作）的是現耕佃人。"
   },
   {
    "topic": "5-2 清治時期農商經濟的發展",
    "hook": "開港以後，臺灣北部的茶葉坐船出國，比很多人還早拿到「國際護照」。",
    "fig": "<svg viewBox='0 0 250 350' width='250' style='max-width:100%;height:auto' role='group' aria-label='開港四口與出口品'><polygon points='165.2,23.2 173.6,29.6 183.0,37.0 197.4,38.8 204.2,49.9 189.8,63.7 189.8,78.4 193.2,88.5 187.2,101.4 183.0,115.2 172.0,144.6 163.4,179.6 151.5,225.6 132.0,257.8 118.4,271.6 110.8,294.6 109.0,308.4 106.5,336.0 96.3,333.2 93.8,322.2 89.5,302.9 84.4,292.8 72.5,284.5 57.2,269.8 49.6,244.0 47.0,234.8 41.0,221.0 42.7,209.0 47.0,193.4 49.6,170.4 59.7,145.6 68.3,136.4 76.7,118.0 83.5,106.0 87.0,101.4 106.5,78.4 112.4,66.4 119.2,58.2 126.0,46.2 144.7,38.8 154.1,34.2 161.7,24.1' fill='var(--greensoft)' stroke='var(--ink)' stroke-width='1.5'/><circle cx='156.6' cy='35.2' r='5' fill='var(--red)'/><text x='148.6' y='27.200000000000003' font-size='15' text-anchor='end' fill='var(--ink)' font-weight='700'>淡水</text><circle cx='183.0' cy='37.9' r='5' fill='var(--red)'/><text x='191.0' y='29.9' font-size='15' text-anchor='start' fill='var(--ink)' font-weight='700'>雞籠</text><circle cx='47.8' cy='234.8' r='5' fill='var(--red)'/><text x='37.8' y='239.8' font-size='15' text-anchor='end' fill='var(--ink)' font-weight='700'>安平</text><circle cx='57.2' cy='269.8' r='5' fill='var(--red)'/><text x='47.2' y='274.8' font-size='15' text-anchor='end' fill='var(--ink)' font-weight='700'>打狗</text><text x='144.7' y='96.8' font-size='14' text-anchor='middle' fill='var(--ink)' font-weight='700'>茶、樟腦</text><text x='87.0' y='230.2' font-size='14' text-anchor='middle' fill='var(--ink)' font-weight='700'>糖</text><text x='102.2' y='165.8' font-size='14' text-anchor='middle' fill='var(--red)' font-weight='700'>重心北移</text><line x1='144.7' y1='184.2' x2='144.7' y2='146.2' stroke='var(--red)' stroke-width='2'/><path d='M144.7 138.2L139.9 146.2L149.5 146.2Z' fill='var(--red)'/></svg>",
-   "figcap": "淡水、安平是正口；雞籠、打狗是 1863–1864 年以子口名義增開。北部出口茶、樟腦，南部出口糖。",
+   "figcap": "淡水、安平是條約最先約定開放的港口；雞籠、打狗是 1863–1864 年增開。北部出口茶、樟腦，南部出口糖。",
    "points": [
     "「一府、二鹿、三艋舺」：府城（臺南）、鹿港、艋舺（今臺北萬華），是清代三大港市。",
     "<b>郊</b>是商人的同業組織；府城三郊是北郊、南郊、港郊，總辦事處叫三益堂。",
-    "開港後的四個港口：<b>淡水、安平</b>是正口，<b>雞籠、打狗</b>是 1863–1864 年由海關以子口名義增開。",
+    "開港後的四個港口：<b>淡水、安平</b>是條約最先約定開放的港口，<b>雞籠、打狗</b>是 1863–1864 年增開。",
     "出口大宗是<b>茶、糖、樟腦</b>：茶和樟腦在北部，糖在南部，經濟重心因此<b>北移</b>。",
     "洋行、買辦、<b>媽振館</b>（茶葉放款、匯兌）活躍；1869 年英商陶德把臺灣烏龍茶從淡水運到<b>紐約</b>，買辦李春生協助。"
    ],
    "mnemonic": "北茶腦、南糖甜，錢往北邊跑。",
-   "trap": "雞籠、打狗不是條約直接寫的正口，是後來以子口名義增開；也不要把「糖在南部」寫成北部。",
+   "trap": "雞籠、打狗不是條約最先約定開放的港口，是 1863–1864 年才增開；也不要把「糖在南部」寫成北部。",
    "joke": "陶德把烏龍茶送到紐約，等於幫臺灣茶辦了一場國際出道記者會。"
   },
   {
@@ -78,7 +78,7 @@
    "fig": "<svg viewBox='0 0 280 174' width='280' style='max-width:100%;height:auto' role='group' aria-label='日治經濟建設時間軸'><line x1='20' y1='86' x2='260' y2='86' stroke='var(--ink)' stroke-width='2'/><line x1='250' y1='86' x2='258.0' y2='86.0' stroke='var(--ink)' stroke-width='2'/><path d='M266 86L258.0 81.2L258.0 90.8Z' fill='var(--ink)'/><circle cx='42.0' cy='86' r='5' fill='var(--red)'/><line x1='42.0' y1='56' x2='42.0' y2='68' stroke='var(--mute)' stroke-width='1.5'/><text x='42.0' y='80' font-size='13' text-anchor='middle' fill='var(--ink)' font-weight='700'>1897</text><rect x='4' y='6' width='80.0' height='50' rx='8' fill='var(--yellowsoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='44.0' y='27.1' font-size='13' text-anchor='middle' fill='var(--ink)'>鴉片</text><text x='44.0' y='44.0' font-size='13' text-anchor='middle' fill='var(--ink)'>開始專賣</text><circle cx='86.0' cy='86' r='5' fill='var(--red)'/><line x1='86.0' y1='106' x2='86.0' y2='116' stroke='var(--mute)' stroke-width='1.5'/><text x='86.0' y='103' font-size='13' text-anchor='middle' fill='var(--ink)' font-weight='700'>1898</text><rect x='46.0' y='116' width='80.0' height='50' rx='8' fill='var(--bluesoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='86.0' y='137.1' font-size='13' text-anchor='middle' fill='var(--ink)'>設土地</text><text x='86.0' y='154.1' font-size='13' text-anchor='middle' fill='var(--ink)'>調查局</text><circle cx='130.0' cy='86' r='5' fill='var(--red)'/><line x1='130.0' y1='56' x2='130.0' y2='68' stroke='var(--mute)' stroke-width='1.5'/><text x='130.0' y='80' font-size='13' text-anchor='middle' fill='var(--ink)' font-weight='700'>1905</text><rect x='90.0' y='6' width='80.0' height='50' rx='8' fill='var(--greensoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='130.0' y='27.1' font-size='13' text-anchor='middle' fill='var(--ink)'>收買</text><text x='130.0' y='44.0' font-size='13' text-anchor='middle' fill='var(--ink)'>大租權</text><circle cx='174.0' cy='86' r='5' fill='var(--red)'/><line x1='174.0' y1='106' x2='174.0' y2='116' stroke='var(--mute)' stroke-width='1.5'/><text x='174.0' y='103' font-size='13' text-anchor='middle' fill='var(--ink)' font-weight='700'>1908</text><rect x='134.0' y='116' width='80.0' height='50' rx='8' fill='var(--redsoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='174.0' y='137.1' font-size='13' text-anchor='middle' fill='var(--ink)'>縱貫鐵路</text><text x='174.0' y='154.1' font-size='13' text-anchor='middle' fill='var(--ink)'>全線通車</text><circle cx='218.0' cy='86' r='5' fill='var(--red)'/><line x1='218.0' y1='56' x2='218.0' y2='68' stroke='var(--mute)' stroke-width='1.5'/><text x='218.0' y='80' font-size='13' text-anchor='middle' fill='var(--ink)' font-weight='700'>1934</text><rect x='178.0' y='6' width='80.0' height='50' rx='8' fill='var(--yellowsoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='218.0' y='27.1' font-size='13' text-anchor='middle' fill='var(--ink)'>日月潭</text><text x='218.0' y='44.0' font-size='13' text-anchor='middle' fill='var(--ink)'>發電所竣工</text></svg>",
    "figcap": "先調查、再收權、接著蓋鐵路與發電所。",
    "points": [
-    "1898 年設臨時臺灣土地調查局；1905 年以公債為主<b>收買大租權</b>，土地產權變單純。",
+    "1898 年設臨時臺灣土地調查局；1904 年公布律令、1905 年以公債為主<b>收買大租權</b>，土地產權變單純。",
     "<b>專賣</b>：鴉片 1897 年、菸草 1905 年、酒 1922 年開始專賣，1901 年各局合併為專賣局，是總督府重要財源。",
     "<b>縱貫鐵路</b>（基隆—打狗）1908 年全線通車，同年在臺中公園舉行全通式。",
     "「<b>工業日本、農業臺灣</b>」是日治前期的分工；1930 年代配合南進開始工業化，1937 年中日戰爭後轉向軍需工業。",
@@ -274,7 +274,7 @@
   {
    "type": "single",
    "points": 2,
-   "stem": "開港後，下圖四個港口中，哪兩個是依條約開放的「正口」？",
+   "stem": "開港後，下圖四個港口中，哪兩個是條約最先約定開放的港口？",
    "passage": "p1",
    "options": [
     "乙、丁",
@@ -285,7 +285,7 @@
    "answer": 1,
    "topic": "5-2 清治時期農商經濟的發展",
    "level": "中",
-   "explain": "甲是淡水、丙是安平，兩者是正口；乙（雞籠）、丁（打狗）是 1863–1864 年由海關以「子口」名義增開的港口。"
+   "explain": "甲是淡水、丙是安平，是條約最先約定開放的兩個港口；乙（雞籠）、丁（打狗）是 1863–1864 年增開的港口。"
   },
   {
    "type": "single",
@@ -316,7 +316,7 @@
    "answer": 3,
    "topic": "5-2 清治時期農商經濟的發展",
    "level": "難",
-   "explain": "減四留六是大租戶減收四成、保留六成：50×0.6＝30 石，納稅義務改由小租戶負擔。只收 20 石是把「留六」算成「留四」；用公債收買大租權是日治 1905 年的事。"
+   "explain": "減四留六是大租戶減收四成、保留六成：50×0.6＝30 石，納稅義務改由小租戶負擔。只收 20 石是把「留六」算成「留四」；用公債收買大租權是日治 1904 到 1905 年的事。"
   },
   {
    "type": "single",
@@ -331,7 +331,7 @@
    "answer": 0,
    "topic": "6-1 殖民地下臺灣的經濟發展與變遷",
    "level": "易",
-   "explain": "1898 年設臨時臺灣土地調查局，1905 年以公債為主收買大租權，大租權從此廢除，小租戶成為土地所有人。"
+   "explain": "1898 年設臨時臺灣土地調查局，1904 到 1905 年以公債為主收買大租權，大租權從此廢除，小租戶成為土地所有人。"
   },
   {
    "type": "single",
@@ -803,7 +803,7 @@
    "topic": "5-2 清治時期農商經濟的發展",
    "level": "中",
    "points": 5,
-   "stem": "下圖是清代大小租關係的示意圖。請依序填答：①圖中「甲」這一層業主的名稱；②墾首要開墾荒地，須先向官府申請取得什麼許可文書？③日治時期大租權被收買廢除的西元年。",
+   "stem": "下圖是清代大小租關係的示意圖。請依序填答：①圖中「甲」這一層業主的名稱；②墾首要開墾荒地，須先向官府申請取得什麼許可文書？③日治時期大租權被收買廢除的西元年（公布律令或發給公債的年份，寫一個即可）。",
    "fig": "<svg viewBox='0 0 340 128' width='340' style='max-width:100%;height:auto' role='group' aria-label='大小租關係圖'><rect x='8' y='10' width='84' height='54' rx='8' fill='var(--yellowsoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='50.0' y='41.9' font-size='14' text-anchor='middle' fill='var(--ink)' font-weight='700'>墾首</text><rect x='128' y='10' width='84' height='54' rx='8' fill='var(--bluesoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='170.0' y='41.9' font-size='14' text-anchor='middle' fill='var(--ink)' font-weight='700'>甲</text><rect x='248' y='10' width='84' height='54' rx='8' fill='var(--greensoft)' stroke='var(--ink)' stroke-width='1.5'/><text x='290.0' y='41.9' font-size='14' text-anchor='middle' fill='var(--ink)' font-weight='700'>現耕佃人</text><line x1='126' y1='37' x2='102.0' y2='37.0' stroke='var(--ink)' stroke-width='2'/><path d='M94 37L102.0 41.8L102.0 32.2Z' fill='var(--ink)'/><line x1='246' y1='37' x2='222.0' y2='37.0' stroke='var(--ink)' stroke-width='2'/><path d='M214 37L222.0 41.8L222.0 32.2Z' fill='var(--ink)'/><text x='110' y='84' font-size='13' text-anchor='middle' fill='var(--ink)'>大租</text><text x='230' y='84' font-size='13' text-anchor='middle' fill='var(--ink)'>小租</text><text x='170' y='114' font-size='13' text-anchor='middle' fill='var(--ink)'>箭頭表示租子交給誰</text></svg>",
    "blanks": [
     "① 甲的名稱",
@@ -813,9 +813,9 @@
    "answer": [
     "小租戶|佃戶|小租主",
     "墾照",
-    "1905|1905年"
+    "1905|1905年|1904|1904年"
    ],
-   "explain": "甲是佃戶，也就是向現耕佃人收小租、再交大租給墾首的小租戶。墾首要先向官府申請墾照，取得開墾許可。1905 年總督府以公債為主收買大租權，大租權從此廢除。"
+   "explain": "甲是佃戶，也就是向現耕佃人收小租、再交大租給墾首的小租戶。墾首要先向官府申請墾照，取得開墾許可。總督府 1904 年公布律令、1905 年以公債為主收買大租權，大租權從此廢除，所以 1904 或 1905 都算對。"
   },
   {
    "type": "fill",
