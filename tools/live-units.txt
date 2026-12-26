@@ -15,3 +15,4 @@ g10-geography-e3
 g10-biology-e1
 g10-history-e3
 g10-earth-e3
+g10-civics-e2
