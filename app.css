@@ -641,3 +641,4 @@ sup,sub{line-height:0;font-size:.75em}
 .vec::after{content:"";position:absolute;right:.06em;top:-.01em;width:.25em;height:.25em;border:solid currentColor;border-width:1.3px 1.3px 0 0;transform:rotate(45deg)}
 @media print{.q{break-inside:avoid}.q svg,.q figure,.q .fig{break-inside:avoid}.stem{break-after:avoid}}
 .fill input{field-sizing:content;min-width:7.5em;max-width:100%}
+@media print{.paper .pq,.paper .fig,.paper .fig svg,.paper table{break-inside:avoid}}
