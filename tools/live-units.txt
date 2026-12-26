@@ -11,3 +11,4 @@ g10-english-e3
 g10-math-e1
 g10-math-e2
 g10-chinese-e3
+g10-geography-e3
