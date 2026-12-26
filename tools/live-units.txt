@@ -26,3 +26,4 @@ g10-chinese-e2
 g10-earth-e1
 g10-earth-e2
 g10-history-e2
+g10-history-e1
